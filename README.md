@@ -5,9 +5,9 @@ fetches it by itself the first time you need it, so there is nothing to download
 
 | | |
 |---|---|
-| File | `morpheus_circuit.wasm`, 3,172,396 bytes |
-| Version | 0.2.0 |
-| SHA-256 | `d12c750ecb37c411329ae982ea64c520b011a11b80b931d7c2decc038902fa6e` |
+| File | `morpheus_circuit.wasm`, 3,825,402 bytes |
+| Version | 0.4.0 |
+| SHA-256 | `2c56ec85137a1e21d0c608ece77295f4bf5f2f3d876d1c867366d2f809d7948d` |
 
 It is one WebAssembly module. It has no access to files or to the network: Mirum hands it a circuit and gets an answer back.
 
